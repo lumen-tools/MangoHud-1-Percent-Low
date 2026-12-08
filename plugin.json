@@ -6,6 +6,6 @@
   "publish": {
     "tags": ["mangohud", "mangoapp", "performance", "fps"],
     "description": "Shows the 1% low frame rate in the performance overlay levels 2, 3 and 4.",
-    "image": "https://opengraph.githubassets.com/1/lumen-tools/Decky-MangoHud-1-Percent-Low"
+    "image": "https://opengraph.githubassets.com/1/lumen-tools/MangoHud-1-Percent-Low"
   }
 }
