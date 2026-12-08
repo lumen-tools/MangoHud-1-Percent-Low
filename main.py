@@ -29,6 +29,8 @@ END_SECTION = "[mangohud-1-percent-low-end]"
 # (MangoHud's preset 2 has been the same since version 0.7.1.)
 # Levels 3 and 4 use MangoHud's fixed layout, which always shows fps_metrics
 # right below the frame rate, so they inherit the built-in preset.
+# To make room for the 1% low, level 2 leaves out the CPU and GPU power, and
+# level 4 the app frame-time graph (gamescope "debug") and "Display Hz".
 BLOCK_LINES = [
     BEGIN,
     "# Written by the Decky plugin \"MangoHud 1% Low\". Turn the option off in the",
@@ -47,8 +49,8 @@ BLOCK_LINES = [
     "vram=1",
     "battery=1",
     "hud_no_margin=1",
-    "gpu_power=1",
-    "cpu_power=1",
+    "gpu_power=0",
+    "cpu_power=0",
     "battery_watt=1",
     "battery_time=1",
     "",
@@ -59,6 +61,8 @@ BLOCK_LINES = [
     "[preset 4]",
     "inherit",
     "fps_metrics=0.01",
+    "debug=0",
+    "refresh_rate=0",
     "",
     END_SECTION,
     END,

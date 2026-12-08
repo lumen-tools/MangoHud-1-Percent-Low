@@ -16,6 +16,13 @@ The value covers the last 10,000 frames (almost 3 minutes at 60 FPS), so give it
 - **Levels 3 and 4**: in the line below the frame rate, labeled `1%`.
 - Level 1 stays as it is.
 
+To make room for it, while the switch is on:
+
+- **Level 2** leaves out the CPU and GPU power (W), so the bar keeps about its usual width.
+- **Level 4** leaves out the app frame-time graph ("App") and "Display Hz".
+
+Turn the switch off and both levels look as before.
+
 ## Install
 
 1. Download `MangoHud-1-Percent-Low.zip` from [Releases](../../releases).
@@ -26,7 +33,7 @@ The value covers the last 10,000 frames (almost 3 minutes at 60 FPS), so give it
 
 Steam's performance overlay is MangoHud (mangoapp). Steam selects a level by telling MangoHud to use its built-in preset 2, 3 or 4. MangoHud reads `~/.config/MangoHud/presets.conf` and uses a section there in place of the built-in preset.
 
-When the switch is on, the plugin writes sections for the presets 2, 3 and 4 to that file: the built-in presets plus `fps_metrics=0.01`. Then it makes MangoHud reload, so the change appears at once. When the switch is off, or when the plugin is uninstalled, it removes these sections again. Anything else in `presets.conf` stays as it is.
+When the switch is on, the plugin writes sections for the presets 2, 3 and 4 to that file: the built-in presets plus `fps_metrics=0.01` (and, in levels 2 and 4, without the elements listed above). Then it makes MangoHud reload, so the change appears at once. When the switch is off, or when the plugin is uninstalled, it removes these sections again. Anything else in `presets.conf` stays as it is.
 
 Notes:
 
