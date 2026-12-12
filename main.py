@@ -231,6 +231,14 @@ class Plugin:
         self._save(settings)
         return self._apply(enabled)
 
+    async def reset(self) -> bool:
+        """Start the 1% low over. mangoapp creates a new, empty 1% low
+        calculation each time it reads fps_metrics from its config, so a
+        reload is all it takes. Works whether the switch is on or off."""
+        n = reload_mangoapp()
+        decky.logger.info(f"1% low reset, reloaded {n} mangoapp process(es)")
+        return n > 0
+
     async def _main(self):
         # Bring presets.conf in line with the saved setting (for example after
         # the file was edited or deleted by hand).

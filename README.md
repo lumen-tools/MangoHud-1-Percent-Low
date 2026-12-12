@@ -2,13 +2,20 @@
 
 A [Decky Loader](https://github.com/SteamDeckHomebrew/decky-loader) plugin for SteamOS that adds the **1% low** frame rate to Steam's performance overlay, levels 2, 3 and 4.
 
-One switch: **Show 1% low**, on or off.
+One switch: **Show 1% low**, on or off. And a button to start the 1% low over: **Reset 1% low**.
 
 ## Why 1% low?
 
 The 1% low is the frame rate of the slowest 1% of frames. It shows how low the frame rate drops, not only how high it is on average. To choose a frame-rate limit, set the limit at or just below the 1% low you see in a game: then the game can hold that frame rate almost all of the time, and it feels smooth.
 
 The value covers the last 10,000 frames (almost 3 minutes at 60 FPS), so give it a moment after loading or changing settings.
+
+## Reset
+
+To start the 1% low over, for example after a loading screen or before you try a frame-rate limit:
+
+- **Reset 1% low** in the plugin: the button counts down 3 seconds, so you can close the menu first. Then the 1% low starts over, and the message **1% Low reset** appears.
+- **Right Shift + F9** on a keyboard: MangoHud's own shortcut, works at any time.
 
 ## Where it appears
 
@@ -39,6 +46,7 @@ Notes:
 
 - The plugin's sections are at the top of `presets.conf`, between the lines `# >>> MangoHud 1% Low (Decky plugin) >>>` and `# <<< MangoHud 1% Low (Decky plugin) <<<`. If you have your own `[preset 2]`, `[preset 3]` or `[preset 4]` in that file, the plugin's sections are used while the switch is on.
 - MangoHud in desktop mode reads the same file, so with the switch on, its presets 2–4 also show the 1% low.
+- **Reset 1% low** makes MangoHud reload its settings once more: each time MangoHud reads `fps_metrics`, it starts the 1% low over. Changing the overlay level does the same.
 - No other plugin that changes Steam's overlay (such as MangoPeel) is needed, and it is better not to use one at the same time.
 
 ## Build
