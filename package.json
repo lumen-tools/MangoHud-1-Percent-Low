@@ -1,6 +1,6 @@
 {
   "name": "decky-mangohud-1-percent-low",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Shows the 1% low frame rate in the Steam performance overlay levels 2, 3 and 4.",
   "type": "module",
   "scripts": {

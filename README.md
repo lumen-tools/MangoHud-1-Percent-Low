@@ -14,7 +14,7 @@ The value covers the last 10,000 frames (almost 3 minutes at 60 FPS), so give it
 
 To start the 1% low over, for example after a loading screen or before you try a frame-rate limit:
 
-- **Reset 1% low** in the plugin: the button counts down 3 seconds, so you can close the menu first. Then the 1% low starts over, and the message **1% Low reset** appears.
+- **Reset 1% low** in the plugin: the menu closes at once, and after 3 seconds the 1% low starts over, so the menu does not count in it. Then the message **1% Low reset** appears. Open the menu again during these 3 seconds, and the button shows the countdown.
 - **Right Shift + F9** on a keyboard: MangoHud's own shortcut, works at any time.
 
 ## Where it appears

@@ -1,4 +1,4 @@
-import { ButtonItem, PanelSection, PanelSectionRow, ToggleField, staticClasses } from "@decky/ui";
+import { ButtonItem, Navigation, PanelSection, PanelSectionRow, ToggleField, staticClasses } from "@decky/ui";
 import { callable, definePlugin, toaster } from "@decky/api";
 import { useEffect, useState } from "react";
 import { FaTachometerAlt } from "react-icons/fa";
@@ -7,8 +7,8 @@ const getEnabled = callable<[], boolean>("get_enabled");
 const setEnabled = callable<[enabled: boolean], boolean>("set_enabled");
 const resetOnePct = callable<[], boolean>("reset");
 
-// Seconds between pressing "Reset 1% low" and the reset, so there is time to
-// close the menu: closing it then does not count in the new 1% low.
+// Seconds between pressing "Reset 1% low" and the reset. The menu closes at
+// once; the wait keeps the menu and its closing out of the new 1% low.
 const COUNTDOWN = 3;
 
 // The countdown lives here, outside the panel, so it keeps running after the
@@ -25,6 +25,7 @@ function setRemaining(n: number) {
 function startReset() {
   if (timer) return;
   setRemaining(COUNTDOWN);
+  Navigation.CloseSideMenus();
   timer = setInterval(async () => {
     if (remaining > 1) {
       setRemaining(remaining - 1);
@@ -71,7 +72,7 @@ function Content() {
       <PanelSectionRow>
         <ButtonItem
           layout="below"
-          description={`Starts the 1% low over after ${COUNTDOWN} seconds, so you can close the menu first. Keyboard: Right Shift + F9.`}
+          description={`Closes the menu and starts the 1% low over after ${COUNTDOWN} seconds. Keyboard: Right Shift + F9.`}
           disabled={count > 0}
           onClick={startReset}
         >
