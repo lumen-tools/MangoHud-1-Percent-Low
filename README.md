@@ -38,9 +38,20 @@ Turn the switch off and both levels look as before.
 
 ## Install
 
-1. Download `MangoHud-1-Percent-Low.zip` from [Releases](../../releases).
-2. In Decky: Settings → Developer → Install Plugin from ZIP (Developer mode must be on in Decky's settings).
-3. Open the Quick Access menu (…), choose **MangoHud 1% Low** and turn on **Show 1% low**.
+**Type:** Decky plugin, for SteamOS devices only (Steam Deck, Legion Go S, Steam Machine …). It is not in the Decky Plugin Store, and there is no Windows or Mac version.
+
+1. Install [Decky Loader](https://github.com/SteamDeckHomebrew/decky-loader) if you do not have it yet.
+2. Open the Quick Access Menu (**…** button) → Decky (plug icon) → **gear icon** → **General** and turn on **Developer mode**.
+3. In the same settings, open **Developer** → **Install Plugin from URL** and enter:
+   ```
+   https://github.com/lumen-tools/MangoHud-1-Percent-Low/releases/latest/download/MangoHud-1-Percent-Low.zip
+   ```
+   Or download `MangoHud-1-Percent-Low.zip` from the [latest release](https://github.com/lumen-tools/MangoHud-1-Percent-Low/releases/latest) (in desktop mode, do not unzip it) and choose **Install Plugin from ZIP File**.
+4. Open the Quick Access Menu (**…**), choose **MangoHud 1% Low** and turn on **Show 1% low**.
+
+**Update:** install the new version the same way, over the old one. Your setting is kept.
+
+**Uninstall:** Decky → gear icon → **Plugins** → **⋯** next to MangoHud 1% Low → **Uninstall**. The plugin then takes its sections out of `presets.conf` again.
 
 ## How it works
 
