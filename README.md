@@ -4,6 +4,12 @@ A [Decky Loader](https://github.com/SteamDeckHomebrew/decky-loader) plugin for S
 
 One switch: **Show 1% low**, on or off. And a button to start the 1% low over: **Reset 1% low**.
 
+<p align="center">
+  <img src="docs/images/screenshot.png" width="320" alt="MangoHud 1% Low in the Quick Access Menu">
+  <br>
+  <sub>The plugin's own interface, rendered outside of Steam with example values.</sub>
+</p>
+
 ## Why 1% low?
 
 The 1% low is the frame rate of the slowest 1% of frames. It shows how low the frame rate drops, not only how high it is on average. To choose a frame-rate limit, set the limit at or just below the 1% low you see in a game: then the game can hold that frame rate almost all of the time, and it feels smooth.
